@@ -1,0 +1,8 @@
+runtime: python312
+entrypoint: gunicorn -b :$PORT main:app
+env_variables:
+  HQ_BRAND_ID: "1"
+# Add secrets securely with Google Secret Manager or App Engine environment settings:
+# HQ_BASE_URL: "https://your-region-api.example/api"
+# HQ_AUTH_TOKEN: "your-base64-encoded-tenant-and-user-token"
+# HQ_PAYMENT_METHOD_ID: "5"
